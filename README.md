@@ -1,0 +1,9 @@
+This project implements a turn-based maze game in which a cat and a mouse compete under predefined rules. The mouse’s objective is to navigate through a maze to locate a piece of cheese, while the cat aims to catch the mouse before it succeeds. The game ends when either the mouse reaches the cheese or the cat and mouse occupy the same room, determining the winner.
+
+The maze is represented as a collection of connected rooms, allowing controlled movement between locations. The cat and the mouse take turns to move, ensuring a structured and predictable game flow. Each turn involves updating the position of one character based on the valid paths available from its current room. This turn-based approach simplifies state management and makes the logic of the game easier to understand and maintain.
+
+The program is designed using modular methods, with each method performing a well-defined task such as moving a character, checking win conditions, and displaying the current game state. This promotes code clarity, reusability, and adherence to good programming practices. Input is handled through the keyboard, allowing the user to interact with the game, while output is displayed on the screen to provide real-time feedback on the positions of the cat, mouse, and cheese.
+
+Winning conditions are checked after each move. If the mouse enters the same room as the cheese, the mouse wins the game. If the cat enters the same room as the mouse at any point, the cat wins. These conditions ensure that the game progresses logically and terminates correctly.
+
+Overall, this project demonstrates the use of control structures, methods, and simple data structures to model a game scenario. It showcases problem decomposition, turn-based logic, and basic game mechanics within a console-based environment
